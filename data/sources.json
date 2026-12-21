@@ -2,45 +2,6 @@
  "count": 50,
  "sources": [
   {
-   "name": "중소기업창업 지원법",
-   "law_type": "법률",
-   "law_id": "001472",
-   "promulgation_no": "21293",
-   "promulgation_date": "2025.12.30",
-   "effective_date": "2026.07.01",
-   "ministry": "중소벤처기업부",
-   "file": "법률_중소기업창업 지원법.md",
-   "mst": "281995",
-   "group": "창업·벤처 코어",
-   "origin": "law.go.kr"
-  },
-  {
-   "name": "중소기업창업 지원법 시행령",
-   "law_type": "대통령령",
-   "law_id": "004974",
-   "promulgation_no": "36640",
-   "promulgation_date": "2026.09.01",
-   "effective_date": "2026.09.01",
-   "ministry": "중소벤처기업부",
-   "file": "대통령령_중소기업창업 지원법 시행령.md",
-   "mst": "289025",
-   "group": "창업·벤처 코어",
-   "origin": "law.go.kr"
-  },
-  {
-   "name": "중소기업창업 지원법 시행규칙",
-   "law_type": "중소벤처기업부령",
-   "law_id": "008263",
-   "promulgation_no": "00107",
-   "promulgation_date": "2025.12.31",
-   "effective_date": "2026.01.01",
-   "ministry": "중소벤처기업부",
-   "file": "중소벤처기업부령_중소기업창업 지원법 시행규칙.md",
-   "mst": "282421",
-   "group": "창업·벤처 코어",
-   "origin": "law.go.kr"
-  },
-  {
    "name": "벤처기업육성에 관한 특별법",
    "law_type": "법률",
    "law_id": "001471",
@@ -473,12 +434,12 @@
    "name": "특허법 시행령",
    "law_type": "대통령령",
    "law_id": "005343",
-   "promulgation_no": "35809",
-   "promulgation_date": "2025.10.01",
-   "effective_date": "2025.10.01",
+   "promulgation_no": "36758",
+   "promulgation_date": "2026.10.13",
+   "effective_date": "2026.12.21",
    "ministry": "지식재산처",
    "file": "대통령령_특허법 시행령.md",
-   "mst": "277553",
+   "mst": "291085",
    "group": "지재·데이터",
    "origin": "law.go.kr"
   },
@@ -512,12 +473,12 @@
    "name": "상표법 시행령",
    "law_type": "대통령령",
    "law_id": "003823",
-   "promulgation_no": "35809",
-   "promulgation_date": "2025.10.01",
-   "effective_date": "2025.10.01",
+   "promulgation_no": "36760",
+   "promulgation_date": "2026.10.13",
+   "effective_date": "2026.12.21",
    "ministry": "지식재산처",
    "file": "대통령령_상표법 시행령.md",
-   "mst": "277543",
+   "mst": "291169",
    "group": "지재·데이터",
    "origin": "law.go.kr"
   },
@@ -650,7 +611,58 @@
    "mst": "291771",
    "group": "온라인 사업",
    "origin": "law.go.kr"
+  },
+  {
+   "name": "중소기업창업 지원법",
+   "law_type": "법률",
+   "law_id": "001472",
+   "promulgation_no": "21293",
+   "promulgation_date": "2025.12.30",
+   "effective_date": "2026.07.01",
+   "ministry": "중소벤처기업부",
+   "file": "법률_중소기업창업 지원법.md",
+   "mst": "281995",
+   "group": "창업·벤처 코어",
+   "origin": "law.go.kr",
+   "stale": true,
+   "stale_reason": "search: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "name": "중소기업창업 지원법 시행령",
+   "law_type": "대통령령",
+   "law_id": "004974",
+   "promulgation_no": "36640",
+   "promulgation_date": "2026.09.01",
+   "effective_date": "2026.09.01",
+   "ministry": "중소벤처기업부",
+   "file": "대통령령_중소기업창업 지원법 시행령.md",
+   "mst": "289025",
+   "group": "창업·벤처 코어",
+   "origin": "law.go.kr",
+   "stale": true,
+   "stale_reason": "search: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "name": "중소기업창업 지원법 시행규칙",
+   "law_type": "중소벤처기업부령",
+   "law_id": "008263",
+   "promulgation_no": "00107",
+   "promulgation_date": "2025.12.31",
+   "effective_date": "2026.01.01",
+   "ministry": "중소벤처기업부",
+   "file": "중소벤처기업부령_중소기업창업 지원법 시행규칙.md",
+   "mst": "282421",
+   "group": "창업·벤처 코어",
+   "origin": "law.go.kr",
+   "stale": true,
+   "stale_reason": "search: <urlopen error [Errno -3] Temporary failure in name resolution>"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "law": "중소기업창업 지원법",
+   "stage": "search",
+   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  }
+ ]
 }
